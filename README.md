@@ -1,16 +1,10 @@
-# CRM
+# Babyyy — Low-Code BPM Platform
 
-A personal CRM and Low-Code Platform project designed to explore how modern business applications can be configured, automated, and scaled without extensive custom development.
-
-The project combines Customer Relationship Management (CRM), workflow automation, user access management, configurable forms, approval processes, and business process digitisation into a single platform. It is being developed as an ongoing initiative to deepen my understanding of Business Analysis, Product Management, System Design, and Low-Code Application Development.
-
----
+Babyyy is a finance-oriented low-code platform for business process management (BPM) and application development. It is under active development.
 
 ## Project Overview
 
-CRM aims to provide a flexible foundation for organisations to manage customer information, sales activities, workflows, approvals, and operational processes through configurable modules rather than hardcoded solutions.
-
-The long-term vision is to evolve the platform into a low-code ecosystem where business users can create forms, workflows, dashboards, permissions, and business applications with minimal technical involvement.
+The project brings configurable forms, business records, approval workflows, automation, and dashboards into one platform. These reusable tools help teams digitise and manage business processes with less custom development.
 
 ---
 
